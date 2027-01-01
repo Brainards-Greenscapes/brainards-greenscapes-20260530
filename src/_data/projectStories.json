@@ -1,5 +1,84 @@
 [
   {
+    "slug": "front-yard-landscape-renovation",
+    "title": "Front Yard Landscape Renovation with a Dry Creek Bed",
+    "metaTitle": "Front Yard Renovation & Dry Creek Bed | Las Cruces, NM",
+    "metaDescription": "See a Las Cruces front yard renovation from start to finish: new drip lines, a hand-set dry creek bed, fresh gravel and landscape lighting.",
+    "heroImage": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-front-yard-finished-03.jpg",
+    "location": "Las Cruces adobe-style residence",
+    "summary": "This front yard had good trees, a good house and not much going on in between. We ran new drip lines, set a dry creek bed by hand, spread fresh gravel and lit the trees. The mesquite stayed. It was doing its job.",
+    "category": "landscaping",
+    "steps": [
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-front-yard-before-03.jpg",
+        "caption": "Before. Thin gravel, bare spots and a few loose rocks by the front walk.",
+        "alt": "Front yard of an adobe-style Las Cruces home before renovation, with thin gravel and scattered rock"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-front-yard-layout-02.jpg",
+        "caption": "We marked the layout on the ground in orange paint. It's easier to move a line than a pile of rock.",
+        "alt": "Orange layout paint on the ground beside a mesquite tree, with a tractor working behind it"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-crew-digging-drip-trench-01.jpg",
+        "caption": "Drip irrigation goes in before the gravel. We dug around the front walk by hand.",
+        "alt": "Crew member digging a drip irrigation trench by hand beside a tiled front walk"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-drip-line-trench-04.jpg",
+        "caption": "The trench runs along the side of the house and branches toward the front yard.",
+        "alt": "Branching drip irrigation trench running through gravel toward a wooden side gate"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-front-yard-grading-02.jpg",
+        "caption": "Front yard graded and shaped, ready for rock.",
+        "alt": "Freshly graded front yard soil curving around trees beside a gravel drive"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-dry-creek-bed-install-02.jpg",
+        "caption": "The dry creek bed starts to take shape. Bigger stones hold the edges and smaller ones fill the middle.",
+        "alt": "Dry creek bed of river rock being set in a curve, with a shovel and wheelbarrow nearby"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-dry-creek-bed-install-04.jpg",
+        "caption": "Every stone is set by hand. The barrel cactus kept its spot and supervised.",
+        "alt": "Hand-set river rock dry creek bed winding past a barrel cactus"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-side-yard-finished-01.jpg",
+        "caption": "Fresh gravel in the side yard, from the house to the gate.",
+        "alt": "Finished side yard with fresh gravel, a gate and stacked firewood"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-dry-creek-bed-finished-01.jpg",
+        "caption": "After. The creek bed runs along both sides of the front walk.",
+        "alt": "Finished dry creek bed on both sides of the front walk at an adobe-style Las Cruces home"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-renovation-las-cruces/landscape-renovation-las-cruces-front-yard-finished-03.jpg",
+        "caption": "Clean gravel, a few boulders and path lights under the old mesquite.",
+        "alt": "Finished front yard with fresh gravel, boulders and path lights under a mature mesquite tree"
+      },
+      {
+        "type": "image",
+        "src": "library/landscape-lighting-las-cruces/landscape-lighting-las-cruces-tree-uplighting-night-02.jpg",
+        "caption": "The same yard after dark. Lights at the base of the trees do most of the work.",
+        "alt": "Landscape lighting on a mesquite tree and adobe-style home at night in Las Cruces"
+      }
+    ],
+    "status": "complete"
+  },
+  {
     "slug": "tree-removal-flagstone-patio",
     "title": "Hazard Tree Removal & Flagstone Patio Rebuild",
     "metaTitle": "Hazard Tree Removal & Flagstone Rebuild | Las Cruces, NM",

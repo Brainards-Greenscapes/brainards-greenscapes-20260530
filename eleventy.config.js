@@ -119,6 +119,7 @@ export default function (eleventyConfig) {
       "service-areas": "Service Areas",
       "portfolio": "Portfolio",
       "projects": "Projects",
+      "front-yard-landscape-renovation": "Front Yard Landscape Renovation",
       "tree-removal-flagstone-patio": "Hazard Tree Removal & Flagstone Patio Rebuild",
       "drainage-channel": "Erosion-Control Drainage Channel",
       "backyard-xeriscape": "Mature Backyard Xeriscape",
