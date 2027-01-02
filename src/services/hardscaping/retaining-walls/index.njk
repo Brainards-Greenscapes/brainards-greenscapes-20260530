@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Retaining Walls in Las Cruces, NM | Brainard's Greenscapes"
 description: "Retaining wall projects in Las Cruces managed end to end by Brainard's Greenscapes — grading, drainage and stonework in-house, wall construction by a specialist. Free estimate."
+serviceType: "Retaining Wall Projects"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Managed End to End</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Retaining Walls in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">A slope that keeps washing out, a bank cutting into usable yard, a grade change that makes half the lot unusable — those are the conversations that lead here. Sometimes the answer is a wall. Often it's regrading, terracing or drainage, and that's worth knowing before you spend money on a wall you don't need.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">A slope that keeps washing out, a bank cutting into usable yard, a grade change that makes half the lot unusable. Those are the conversations that lead here. Sometimes the answer is a wall. Often it's regrading, terracing or drainage, and in Las Cruces that's worth knowing before you spend money on a wall you don't need.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Straight Answer First</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">How We Handle Retaining Wall Work</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">How We Handle Retaining Wall Work in Las Cruces</h2>
       <p class="text-gray-600 leading-relaxed mb-4">Retaining walls aren't David's main focus, and he'd rather tell you that than pretend otherwise. When a job needs one, he takes it on as the contractor of record and brings in a wall specialist for the structural build. He manages the project, stands behind the result, and you deal with him throughout.</p>
       <p class="text-gray-600 leading-relaxed mb-4">The work around the wall is his crew's own: the excavation and grading, the drainage behind and below it, the gravel backfill, and the stone, borders, steps and planting that make the finished slope look like it belongs there. In practice that surrounding work is most of what determines whether a wall holds up.</p>
       <p class="text-gray-600 leading-relaxed mb-4">He'll also tell you when you don't need one. A lot of slopes in this valley are better solved by regrading, a terraced bed held with stone borders, or a drainage channel that stops water from attacking the bank in the first place — all of which his crew does directly and at a fraction of the cost.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We take on retaining wall projects in Las Cruces and the surrounding area. The foothill lots in Picacho Hills and Dripping Springs have real grade to deal with. Flatter in-town lots usually need drainage more than they need a wall. I'll tell you which one you have.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">

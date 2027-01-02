@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Paver Installation in Las Cruces, NM | Brainard's Greenscapes"
 description: "Hand-laid paver patios, walkways and aprons in Las Cruces. Compacted base, proper edge restraint, set stone by stone. Free estimate."
+serviceType: "Paver Installation"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Hand-Laid, Stone by Stone</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Paver Installation in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">Pavers suit this valley for a reason: they flex with ground that moves instead of cracking, they hold their color under UV that chalks lesser surfaces, and a damaged piece can be lifted and swapped without touching the rest. The craft is in the base and the edges.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">Pavers suit Las Cruces for a reason. They flex with ground that moves instead of cracking. They hold their color under a sun that chalks lesser surfaces. A damaged piece lifts out and gets swapped without touching the rest. The craft is in the base and the edges.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Why Pavers Work Here</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Why Pavers Work in the Desert</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Why Pavers Work in Las Cruces Soil</h2>
       <p class="text-gray-600 leading-relaxed mb-4">Soil in the Mesilla Valley moves with moisture. A rigid, continuous surface has to relieve that stress somewhere, and it does it by cracking. A paver field is hundreds of small units with joints between them, so the same movement is absorbed across the whole field instead of splitting one slab.</p>
       <p class="text-gray-600 leading-relaxed mb-4">They also age well under our sun. Through-body color holds up where a surface coating would chalk, and a paver that does get stained or chipped comes out individually and gets replaced.</p>
       <p class="text-gray-600 leading-relaxed mb-4">Every paver David's crew sets goes down by hand on base compacted in lifts, with real edge restraint around the perimeter. That is the whole difference between a field that stays tight and one that spreads.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We set pavers across Las Cruces and the Mesilla Valley. The ground changes as you move through town. Sonoma Ranch is loose sand, Talavera is hard clay and rock, and the valley floor is old farm soil. We match the base depth to what we find on your lot.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">

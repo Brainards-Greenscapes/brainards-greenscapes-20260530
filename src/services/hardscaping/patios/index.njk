@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Paver and Flagstone Patios in Las Cruces, NM | Brainard's Greenscapes"
 description: "Paver and flagstone patio installation in Las Cruces. Hand-laid on a compacted base and graded to drain away from the house. Free estimate."
+serviceType: "Patio Installation"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Outdoor Living</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Paver and Flagstone Patios in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">A patio here has to handle 100-degree afternoons, ground that moves with moisture, and a monsoon that can drop an inch in twenty minutes. What decides whether it still looks right in five years isn't the stone on top — it's the base underneath and which way the surface sends water.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">A patio in Las Cruces has to handle 100-degree afternoons, ground that moves with moisture, and a monsoon that drops an inch in twenty minutes. What decides whether it still looks right in five years isn't the stone on top. It's the base underneath and which way the surface sends water.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Built for This Climate</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Patios Built for This Climate</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Patios Built for the Las Cruces Climate</h2>
       <p class="text-gray-600 leading-relaxed mb-4">David's crew hand-lays paver patios and sets flagstone, dry-laid or mortared, on a base compacted in lifts. Courtyard rebuilds, fire pit surrounds, and extensions onto an existing patio are all regular work.</p>
       <p class="text-gray-600 leading-relaxed mb-4">Material choice is mostly about how you want it to feel underfoot and how much pattern you want. Flagstone gives you irregular, organic shapes and a natural look that suits adobe and territorial homes. Pavers give you repeatable geometry, tighter joints, and a surface that is simple to lift and reset years down the line.</p>
       <p class="text-gray-600 leading-relaxed mb-4">If a job calls for a poured concrete element, David subcontracts that piece to a finisher and stays the contractor of record. The hand-laid stone and paver work is done in-house by his own crew.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We build patios across Las Cruces and the surrounding valley. Where the patio sits decides how we grade it. A walled courtyard off the Plaza sheds water differently than an open lot on the east mesa. We walk the ground before we set a fall.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">

@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Walkways and Garden Paths in Las Cruces, NM | Brainard's Greenscapes"
 description: "Flagstone, paver and gravel walkways in Las Cruces. Level, well-drained paths that hold their line year after year. Free estimate."
+serviceType: "Walkway and Garden Path Installation"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Paths That Hold Their Line</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Walkways and Garden Paths in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">A walkway is the part of the yard people actually touch every day. Done right it's level underfoot, sheds water instead of damming it, and still reads as a clean line years later. Done quickly, it sinks, spreads, and turns into a trip hazard by the second summer.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">A walkway is the part of the yard people actually touch every day. Done right in Las Cruces it stays level underfoot, sheds water instead of damming it, and still reads as a clean line years later. Done quickly, it sinks, spreads, and turns into a trip hazard by the second summer.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Four Ways to Build a Path</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Walkways That Last in the Desert</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Walkways That Last in Las Cruces</h2>
       <p class="text-gray-600 leading-relaxed mb-4">There are a few surfaces worth considering here, and the right one depends on traffic and look. Hand-laid pavers give the most uniform, formal line. Flagstone gives irregular, natural shapes that suit adobe and territorial architecture. A fine gravel path held between stone borders is the most economical and, in a xeriscape, often the most natural fit.</p>
       <p class="text-gray-600 leading-relaxed mb-4">All of them need the same thing underneath: a compacted base and an edge that holds. A path without edges spreads into the yard a little each year until the line is gone.</p>
       <p class="text-gray-600 leading-relaxed mb-4">Flagstone steppers set into gravel are the fourth option, for low-traffic routes like a side yard or a run to a gate, where a continuous surface isn't worth the cost.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We set walkways and garden paths across Las Cruces and the valley towns. Caliche sits close to the surface in parts of town, and that changes how deep we can cut. We find that out on the site walk, not on the day of the dig.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">

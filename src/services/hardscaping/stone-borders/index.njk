@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Stone Borders in Las Cruces, NM | Brainard's Greenscapes"
 description: "Stone border installation in Las Cruces. Define planting beds, hold gravel in place, and give a desert yard clean lines that last. Free estimate."
+serviceType: "Stone Border Installation"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Define Your Landscape</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Stone Borders in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">In a yard that's mostly rock, the border is the design. It's the line that separates a bed from a path, keeps gravel from drifting where it doesn't belong, and gives the whole yard a shape that holds through a monsoon and still reads clean in December.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">In a Las Cruces yard that's mostly rock, the border is the design. It's the line that separates a bed from a path. It keeps gravel from drifting where it doesn't belong. And it gives the yard a shape that holds through a monsoon and still reads clean in December.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Structure That Lasts</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Why Stone Borders Matter Here</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">Why Stone Borders Matter in Las Cruces Yards</h2>
       <p class="text-gray-600 leading-relaxed mb-4">Without defined edges, a desert landscape slowly blurs. Gravel migrates into planting beds, the fine material in a path works its way into the rock, and the shape someone paid for a few years ago disappears a few inches at a time.</p>
       <p class="text-gray-600 leading-relaxed mb-4">A stone border fixes that line in place. David's crew sets them by hand, stone by stone — river rock for an organic, curving edge, cut or stacked stone for something more formal. Dry-stack suits most residential yards and moves with the ground; mortared borders give a crisper, more architectural line.</p>
       <p class="text-gray-600 leading-relaxed mb-4">They do structural work as well as visual. A border set along a slope slows sheet flow and keeps a bed from washing downhill, and a border around a tree ring holds a watering basin where the water is actually needed.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We set stone borders across Las Cruces and the nearby valley towns. Most of this work is holding gravel in place on ground that wants to move it. On a slope we set the stone deeper and back it with base so the line stays put.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">

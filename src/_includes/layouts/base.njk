@@ -99,6 +99,36 @@
   {{ faqJsonLd | safe }}
   </script>
   {% endif %}
+
+  {% if serviceType %}
+  <!-- JSON-LD: Service (ties the service to the areas served) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": {{ serviceType | dump | safe }},
+    "name": {{ serviceName | default(serviceType + " in " + site.address.full) | dump | safe }},
+    "url": "{{ site.url }}{{ page.url }}",
+    "provider": {
+      "@type": "LandscapingBusiness",
+      "name": {{ site.name | dump | safe }},
+      "telephone": "{{ site.phone }}",
+      "url": "{{ site.url }}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "{{ site.address.city }}",
+        "addressRegion": "{{ site.address.state }}",
+        "addressCountry": "US"
+      }
+    },
+    "areaServed": [
+      {% for area in serviceAreasSorted %}
+      { "@type": "City", "name": {{ area.name | dump | safe }}, "addressRegion": {{ area.state | dump | safe }} }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+  </script>
+  {% endif %}
 </head>
 <body class="font-body text-gray-800 bg-white antialiased">
   <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-green-800 focus:font-semibold" href="#main">

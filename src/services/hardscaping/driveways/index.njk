@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Gravel Driveways & Paver Aprons in Las Cruces, NM | Brainard's Greenscapes"
 description: "Gravel driveways, parking pads, and hand-laid paver aprons in Las Cruces. Proper base prep and grading so the surface drains and stays put. Free estimate."
+serviceType: "Gravel Driveway and Paver Apron Installation"
 faqJsonLd: >
   {
     "@context": "https://schema.org",
@@ -79,7 +80,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <p class="text-green-300 font-semibold text-sm uppercase tracking-wider mb-4">Gravel &amp; Pavers</p>
     <h1 class="font-heading text-5xl md:text-6xl font-bold mb-6">Gravel Driveways &amp; Paver Aprons in Las Cruces, NM</h1>
-    <p class="text-green-100 text-lg max-w-2xl mb-8">Gravel driveways are the practical surface across most of the Mesilla Valley — they handle heat and ground movement, they cost a fraction of a slab, and a worn section can be refreshed instead of replaced. The difference between one that lasts and one that ruts out by August is entirely in the base and the grading underneath it.</p>
+    <p class="text-green-100 text-lg max-w-2xl mb-8">Gravel driveways are the practical surface across most of Las Cruces and the Mesilla Valley. They handle heat and ground movement. They cost a fraction of a slab, and a worn section gets refreshed instead of replaced. The difference between one that lasts and one that ruts out by August is all in the base and the grading underneath it.</p>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="/contact/" class="inline-flex items-center justify-center px-8 py-3 bg-green-700 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">Schedule a Free Consultation</a>
       <a href="tel:{{ site.phoneRaw }}" class="inline-flex items-center justify-center px-8 py-3 border-2 border-green-400 text-green-300 font-semibold rounded-lg hover:bg-green-900 transition-colors">Call {{ site.phone }}</a>
@@ -106,7 +107,7 @@ faqJsonLd: >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-green-700 font-semibold text-sm uppercase tracking-wider mb-2">Straight Answer First</p>
-      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">What We Build — and What We Don't</h2>
+      <h2 class="font-heading text-3xl font-bold text-gray-900 mb-6">What We Build in Las Cruces — and What We Don't</h2>
       <p class="text-gray-600 leading-relaxed mb-4">David's crew builds gravel driveways, gravel parking pads and turnarounds, and hand-laid paver aprons and approaches. That is the work they do themselves, start to finish, and it is the work he stands behind.</p>
       <p class="text-gray-600 leading-relaxed mb-4">He does not pour or pave concrete or asphalt driveways. When a job needs a small concrete element, he subcontracts that piece to a finisher and stays the contractor of record. If what you actually want is a full concrete drive, he'll say so and point you toward a paving contractor instead of stretching to take the job.</p>
       <p class="text-gray-600 leading-relaxed mb-4">That's a narrower list than some outfits advertise, and it's deliberate. The crew does this work constantly, which is why the base goes in right and the surface still looks the way it did on day one a few summers later.</p>
@@ -300,6 +301,9 @@ faqJsonLd: >
     </div>
   </div>
 </section>
+
+{% set areaLead %}We build gravel drives and paver aprons across Las Cruces and out into the county. A long rural approach in Doña Ana or Fairacres takes a different base than a short in-town drive. We size the rock and the depth to the traffic and the slope.{% endset %}
+{% include "partials/service-areas-block.njk" %}
 
 <!-- Related Services -->
 <section class="py-16 bg-white">
